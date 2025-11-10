@@ -1,3 +1,6 @@
 from django.contrib import admin
+from .models import HomeView, Program, Video, Speakers
 
-# Register your models here.
+models = [ HomeView, Program, Video, Speakers]
+
+admin.site.register(models) 
